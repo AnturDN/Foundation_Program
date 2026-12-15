@@ -38,6 +38,7 @@ function validateUserName(username)
     if (username.toLowerCase().includes("admin")) {
         return "Reserved Word";
     }
+    
     return "Available";
 }
 
